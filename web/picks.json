@@ -1,6 +1,6 @@
 {
-  "date": "23/12/2026",
-  "updated_at": "2026-12-23T06:48:54.708139+00:00",
+  "date": "24/12/2026",
+  "updated_at": "2026-12-24T06:57:50.498542+00:00",
   "picks": [
     {
       "home": "Sheffield United",
@@ -15,9 +15,26 @@
       "value_score": 55.6,
       "confidence": "high",
       "analysis": "โคตรเข้าเว้ย! value score 55.6 คะแนน · 22 เจ้ามั่นใจ · implied prob 56% · odds 1.8",
-      "odds_home": 3.14,
+      "odds_home": 3.15,
       "odds_draw": 3.44,
       "odds_away": 2.13
+    },
+    {
+      "home": "Tranmere Rovers",
+      "away": "Accrington Stanley",
+      "league": "League 2",
+      "commence": "2026-12-26T15:00:00Z",
+      "home_win_pct": 50,
+      "draw_pct": 29,
+      "away_win_pct": 28,
+      "bet": "Over 2.5 ประตู",
+      "odds_target": 1.8,
+      "value_score": 55.6,
+      "confidence": "high",
+      "analysis": "โคตรเข้าเว้ย! value score 55.6 คะแนน · 17 เจ้ามั่นใจ · implied prob 56% · odds 1.8",
+      "odds_home": 1.99,
+      "odds_draw": 3.41,
+      "odds_away": 3.54
     },
     {
       "home": "Club Brugge",
@@ -25,33 +42,16 @@
       "league": "Belgium First Div",
       "commence": "2026-12-26T12:30:00Z",
       "home_win_pct": 74,
-      "draw_pct": 20,
-      "away_win_pct": 16,
+      "draw_pct": 19,
+      "away_win_pct": 15,
       "bet": "Over 2.5 ประตู",
-      "odds_target": 1.83,
-      "value_score": 54.6,
-      "confidence": "high",
-      "analysis": "โคตรเข้าเว้ย! value score 54.6 คะแนน · 19 เจ้ามั่นใจ · implied prob 55% · odds 1.83",
-      "odds_home": 1.35,
-      "odds_draw": 5.11,
-      "odds_away": 6.36
-    },
-    {
-      "home": "Olympiakos Piraeus",
-      "away": "AEK Athens",
-      "league": "Super League - Greece",
-      "commence": "2026-12-23T18:00:00Z",
-      "home_win_pct": 54,
-      "draw_pct": 29,
-      "away_win_pct": 25,
-      "bet": "Olympiakos Piraeus ชนะ",
       "odds_target": 1.84,
       "value_score": 54.3,
       "confidence": "high",
-      "analysis": "โคตรเข้าเว้ย! value score 54.3 คะแนน · 19 เจ้ามั่นใจ · implied prob 54% · odds 1.84",
-      "odds_home": 1.84,
-      "odds_draw": 3.5,
-      "odds_away": 3.96
+      "analysis": "โคตรเข้าเว้ย! value score 54.3 คะแนน · 20 เจ้ามั่นใจ · implied prob 54% · odds 1.84",
+      "odds_home": 1.35,
+      "odds_draw": 5.16,
+      "odds_away": 6.46
     }
   ]
 }
